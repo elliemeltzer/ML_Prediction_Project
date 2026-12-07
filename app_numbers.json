@@ -1,0 +1,126 @@
+{
+  "target": "next_week_vol",
+  "columns": [
+    "return_5d",
+    "return_20d",
+    "rv_5d",
+    "rv_20d",
+    "rv_60d",
+    "range_5d",
+    "volume_change_5d",
+    "drawdown_60d",
+    "ticker_EEM",
+    "ticker_EFA",
+    "ticker_GLD",
+    "ticker_HYG",
+    "ticker_IEF",
+    "ticker_IWM",
+    "ticker_LQD",
+    "ticker_QQQ",
+    "ticker_SPY",
+    "ticker_TLT",
+    "ticker_USO",
+    "ticker_VNQ",
+    "ticker_XLF",
+    "ticker_XLK"
+  ],
+  "numeric_features": [
+    "return_5d",
+    "return_20d",
+    "rv_5d",
+    "rv_20d",
+    "rv_60d",
+    "range_5d",
+    "volume_change_5d",
+    "drawdown_60d"
+  ],
+  "tickers": [
+    "EEM",
+    "EFA",
+    "GLD",
+    "HYG",
+    "IEF",
+    "IWM",
+    "LQD",
+    "QQQ",
+    "SPY",
+    "TLT",
+    "USO",
+    "VNQ",
+    "XLF",
+    "XLK"
+  ],
+  "defaults": {
+    "return_5d": 0.0024196401535201417,
+    "return_20d": 0.008058344435494469,
+    "rv_5d": 0.12012464032958262,
+    "rv_20d": 0.13767689582404427,
+    "rv_60d": 0.1452040588366425,
+    "range_5d": 0.009740727089545455,
+    "volume_change_5d": -0.010529971087816392,
+    "drawdown_60d": -0.021504290329015963,
+    "ticker_EEM": 0.0,
+    "ticker_EFA": 0.0,
+    "ticker_GLD": 0.0,
+    "ticker_HYG": 0.0,
+    "ticker_IEF": 0.0,
+    "ticker_IWM": 0.0,
+    "ticker_LQD": 0.0,
+    "ticker_QQQ": 0.0,
+    "ticker_SPY": 0.0,
+    "ticker_TLT": 0.0,
+    "ticker_USO": 0.0,
+    "ticker_VNQ": 0.0,
+    "ticker_XLF": 0.0,
+    "ticker_XLK": 0.0
+  },
+  "bounds": {
+    "return_5d": {
+      "low": -0.07880557616675193,
+      "high": 0.06986655366272188,
+      "default": 0.0024196401535201417
+    },
+    "return_20d": {
+      "low": -0.15000995081045293,
+      "high": 0.128550851550173,
+      "default": 0.008058344435494469
+    },
+    "rv_5d": {
+      "low": 0.01713101208222556,
+      "high": 0.6021347175990118,
+      "default": 0.12012464032958262
+    },
+    "rv_20d": {
+      "low": 0.02863799923976335,
+      "high": 0.5653282767304795,
+      "default": 0.13767689582404427
+    },
+    "rv_60d": {
+      "low": 0.032760460557849785,
+      "high": 0.5607227089892479,
+      "default": 0.1452040588366425
+    },
+    "range_5d": {
+      "low": 0.0019510714813882842,
+      "high": 0.04002640642923511,
+      "default": 0.009740727089545455
+    },
+    "volume_change_5d": {
+      "low": -1.2920224798253601,
+      "high": 1.3060473989065642,
+      "default": -0.010529971087816392
+    },
+    "drawdown_60d": {
+      "low": -0.23544849151532074,
+      "high": 0.0,
+      "default": -0.021504290329015963
+    }
+  },
+  "low_factor": 0.43788663829453034,
+  "high_factor": 1.8022286384249429,
+  "coverage": 0.8891625615763546,
+  "test_mae": 0.0523,
+  "mae_ci_low": 0.0464,
+  "mae_ci_high": 0.0608,
+  "improvement_vs_persistence": 0.197
+}
