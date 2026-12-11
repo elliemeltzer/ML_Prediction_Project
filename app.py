@@ -5,7 +5,9 @@ import pandas as pd
 import streamlit as st
 import matplotlib.pyplot as plt
 from matplotlib.ticker import PercentFormatter
+from pathlib import Path
 
+BASE_DIR = Path(__file__).resolve().parent
 
 st.set_page_config(
     page_title="ETF Volatility Forecast",
@@ -21,9 +23,11 @@ st.markdown(
 
 @st.cache_resource
 def load_files():
-    model = joblib.load("model.pkl")
-    with open("app_numbers.json") as file:
+    model = joblib.load(BASE_DIR / "model.pkl")
+
+    with (BASE_DIR / "app_numbers.json").open() as file:
         numbers = json.load(file)
+
     return model, numbers
 
 
@@ -54,6 +58,11 @@ default_ticker = (
     nums["tickers"].index("SPY")
     if "SPY" in nums["tickers"]
     else 0
+)
+
+st.sidebar.caption(
+    "Adjust recent market conditions to see how the forecast "
+    "and uncertainty range change."
 )
 
 ticker = st.sidebar.selectbox(
@@ -170,7 +179,8 @@ ax.set_ylabel("Forecast annualized volatility")
 ax.legend()
 plt.tight_layout()
 
-st.pyplot(fig)
+st.pyplot(fig, use_container_width=True)
+plt.close(fig)
 
 st.info(
     "Use this forecast as an input to position sizing and risk limits, "
