@@ -4,6 +4,8 @@ This project asks whether information available at the end of the current tradin
 
 **[Open the Streamlit dashboard](https://mlpredictionproject-o5reardngkrkmkwglcwqmv.streamlit.app/)**
 
+**Youtube Link:** https://youtu.be/9AL8cfPN8Fw 
+
 ## Data
 
 The dataset contains adjusted daily price and volume data for 14 ETFs from Yahoo Finance, beginning in January 2010. I converted the daily data into a weekly ETF panel and created predictors using only information available at the time of each forecast.
